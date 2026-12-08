@@ -25,7 +25,7 @@
 
 ## 🔬 Research
 
-**Student Researcher, Elite Research Lab, AIUB** (Jan 2026 – Present)
+**Student Researcher, Elite Research Lab, AIUB** (Jan 2026 – Aug 2026)
 *Advisor: Dr. Abhijit Bhowmik*
 
 - Federated learning for **medical imaging, remote sensing and network intrusion detection** under non-IID data (FedAvg, FedProx)
