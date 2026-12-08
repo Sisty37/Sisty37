@@ -43,7 +43,7 @@
 
 | # | Paper | Venue | Status |
 |---|-------|-------|--------|
-| 1 | **Measuring Explanation Agreement in Federated Intrusion Detection: A Noise-Aware Evaluation Protocol** | TAIIS 2026, Taiwan | ✅ Accepted |
+| 1 | **Measuring Explanation Agreement in Federated Intrusion Detection: A Noise-Aware Evaluation Protocol** | TAIIS 2026, Taiwan | 🎤 Presented |
 | 2 | **Robust and Explainable Federated Learning for MRI Classification: A Leakage-Controlled Study with Aggregation and Cross-Dataset Analysis** | ICDMIS 2026, Sri Lanka · Springer LNNS | 🎤 Presented |
 | 3 | **CreditGuard: A Leakage-Free, Calibrated and Explainable Framework for Real-Time Credit Risk Assessment** | ICDMIS 2026, Sri Lanka · Springer LNNS | 🎤 Presented |
 | 4 | Trading Payload for Comparable Accuracy: A Duplicate-Controlled, Communication-Aware Federated Study of Brain Tumor MRI Backbones | IEEE COMPAS 2026, Dhaka | 🎤 Presented |
